@@ -221,6 +221,7 @@ __marimo__/
 
 # Workshop ham videolari, gecici ciktilar ve model agirliklari
 videolar/
+örnek videolar/
 ciktilar/
 *.pt
 *.onnx

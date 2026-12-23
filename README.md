@@ -51,11 +51,25 @@ python ust_gecit_analizi.py
 
 ## Örnek Çıktılar
 
+### Kendi Çektiğim Videolar Üzerinde YOLOv8s + ByteTrack
+
+Kendi çektiğim 8K üst geçit videolarını (`960x540` ölçekleyerek) `dersler/_22_ders.py` ile çalıştırdığım sonuçlar:
+
+![Kendi videom 1 trafik analizi](gorseller/kendi_video_1.jpg)
+
+![Kendi videom 1 önizleme](gorseller/kendi_video_1.gif)
+
+![Kendi videom 2 trafik analizi](gorseller/kendi_video_2.jpg)
+
+![Kendi videom 2 önizleme](gorseller/kendi_video_2.gif)
+
+### Ders Videoları ve Benzetim Çıktıları
+
 Ders 19'un benzetim sahnesinde kesişim kipi çıktısı:
 
 ![Su üstü hedef tespiti](gorseller/19_ders_su_ustu_tespit.jpg)
 
-Ders 22 (YOLOv8s + ByteTrack) kodunun trafik videosu üzerindeki çıktısı:
+Ders 22 (YOLOv8s + ByteTrack) kodunun dersteki trafik videosu üzerindeki çıktısı:
 
 ![YOLOv8 trafik analizi](gorseller/22_ders_trafik_analizi.jpg)
 
