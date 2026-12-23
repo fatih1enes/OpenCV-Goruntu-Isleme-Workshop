@@ -23,11 +23,11 @@ Su üstü hedef tespiti (örnek sahne):
 
 ![Su üstü hedef tespiti](gorseller/19_ders_su_ustu_tespit.jpg)
 
-Ders trafik videosu:
+Otoyol trafik videosu:
 
-![Ders trafik videosu](gorseller/22_ders_trafik_analizi.jpg)
+![Otoyol trafik videosu](gorseller/22_ders_trafik_analizi.jpg)
 
-![Ders trafik videosu önizleme](gorseller/22_ders_trafik_demo.gif)
+![Otoyol trafik videosu önizleme](gorseller/22_ders_trafik_demo.gif)
 
 ## Kurulum ve Çalıştırma
 
