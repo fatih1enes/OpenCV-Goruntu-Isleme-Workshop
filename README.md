@@ -2,7 +2,8 @@
 
 İlim Yayma Cemiyeti & Alaca Teknoloji Takımı tarafından düzenlenen **İYC Tech Workshop** kapsamındaki Python ve OpenCV ders çalışmalarını bu depoda topladım.
 
-**Eğitmen:** Ali Çetinkaya ([github.com/acetinkaya](https://github.com/acetinkaya))
+> **Eğitmen:** Ali Çetinkaya ([github.com/acetinkaya](https://github.com/acetinkaya))  
+> **Kaynak:** [OpenCV-ile-Bilgisayarli-Goru-Uygulamalari](https://github.com/acetinkaya/OpenCV-ile-Bilgisayarli-Goru-Uygulamalari-Veriyi-isle-Gelecegi-Kodla)
 
 ## Örnek Çıktılar
 
