@@ -4,6 +4,45 @@
 
 **Eğitmen:** Ali Çetinkaya ([github.com/acetinkaya](https://github.com/acetinkaya))
 
+## Örnek Çıktılar
+
+Üst geçit trafik videosu 1:
+
+![Trafik videosu 1](gorseller/kendi_video_1.jpg)
+
+![Trafik videosu 1 önizleme](gorseller/kendi_video_1.gif)
+
+Üst geçit trafik videosu 2:
+
+![Trafik videosu 2](gorseller/kendi_video_2.jpg)
+
+![Trafik videosu 2 önizleme](gorseller/kendi_video_2.gif)
+
+Su üstü hedef tespiti (örnek sahne):
+
+![Su üstü hedef tespiti](gorseller/19_ders_su_ustu_tespit.jpg)
+
+Ders trafik videosu:
+
+![Ders trafik videosu](gorseller/22_ders_trafik_analizi.jpg)
+
+![Ders trafik videosu önizleme](gorseller/22_ders_trafik_demo.gif)
+
+## Kurulum ve Çalıştırma
+
+```powershell
+uv venv
+.\.venv\Scripts\activate
+uv pip install numpy matplotlib pillow opencv-python opencv-contrib-python scikit-image ipykernel customtkinter ultralytics lap
+```
+
+Çalıştırmak için:
+
+```powershell
+python test_kurulum.py
+python dersler/_22_ders.py
+```
+
 ## Dosyalar
 
 | Dosya | Konu | Ne Yapar? |
@@ -32,42 +71,3 @@
 | [`dersler/_21_ders.py`](dersler/_21_ders.py) | YOLO | Kamera, resim veya videoda hazır modelle nesne (araç, insan vb.) tespit eder. |
 | [`dersler/_22_ders.py`](dersler/_22_ders.py) | Trafik | Videodaki araçları takip edip sol/sağ şeritte sayar ve yoğunluğu gösterir. |
 | [`ust_gecit_analizi.py`](ust_gecit_analizi.py) | Trafik | Üst geçit videosu için araç sayımı, alan seçimi ve plaka bulanıklaştırma denemesi. |
-
-## Kurulum ve Çalıştırma
-
-```powershell
-uv venv
-.\.venv\Scripts\activate
-uv pip install numpy matplotlib pillow opencv-python opencv-contrib-python scikit-image ipykernel customtkinter ultralytics lap
-```
-
-Çalıştırmak için:
-
-```powershell
-python test_kurulum.py
-python dersler/_22_ders.py
-```
-
-## Örnek Çıktılar
-
-Üst geçit trafik videosu 1:
-
-![Trafik videosu 1](gorseller/kendi_video_1.jpg)
-
-![Trafik videosu 1 önizleme](gorseller/kendi_video_1.gif)
-
-Üst geçit trafik videosu 2:
-
-![Trafik videosu 2](gorseller/kendi_video_2.jpg)
-
-![Trafik videosu 2 önizleme](gorseller/kendi_video_2.gif)
-
-Su üstü hedef tespiti (örnek sahne):
-
-![Su üstü hedef tespiti](gorseller/19_ders_su_ustu_tespit.jpg)
-
-Ders trafik videosu:
-
-![Ders trafik videosu](gorseller/22_ders_trafik_analizi.jpg)
-
-![Ders trafik videosu önizleme](gorseller/22_ders_trafik_demo.gif)
