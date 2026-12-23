@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-from d03_01_histogram_analizi import histogram_ciz, histogram_yorumla
+from _6_Ders import histogram_ciz, histogram_yorumla
 
 PENCERE = "3. Ders - Canli Histogram"
 YEDEK_VIDEO = "veri/video/ornek.mp4"

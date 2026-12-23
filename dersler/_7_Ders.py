@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-from d03_01_histogram_analizi import histogram_ciz, ornek_uret
+from _6_Ders import histogram_ciz, ornek_uret
 
 
 def germe(gri):
