@@ -71,7 +71,3 @@ Ders trafik videosu:
 ![Ders trafik videosu](gorseller/22_ders_trafik_analizi.jpg)
 
 ![Ders trafik videosu önizleme](gorseller/22_ders_trafik_demo.gif)
-
----
-
-Video dosyaları ve indirilen model dosyaları boyutları büyük olduğu için GitHub'a yüklenmedi.
